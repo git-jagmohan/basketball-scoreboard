@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+}
+
+
+ @import url('https://fonts.cdnfonts.com/css/ds-digital');
+ *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+ }
+
+body{
+    background-color: #eee;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+    display: flex;
+    margin: 25px auto;
+    padding: 45px 80px 65px;
+    background: #10285f;
+    justify-content: space-around;
+    gap: 80px;
+    position: relative;
+    width: 95%;
+
+}.team{
+    width: 80px;
+    text-align: center;
+}
+h3{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 10px 0 10px;
+
+}.score{
+    background: black;
+    font-family: 'ds-digital',sans-serif;
+    color: red;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 70px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    margin-top: 0px;
+}
+.buttons{
+    background: transparent;
+    display: flex;justify-content: center;
+    gap: 10px;    
+}
+.buttons button{
+    color: white;
+    border: 1px solid #fff;
+    background: transparent;
+     font-family: 'ds-digital',sans-serif;
+     font-weight: lighter;
+     width: 40px;
+     height: 30px;
+     border-radius: 4px;
+     padding: 5px;
+     cursor: pointer;   
+}
+.buttons button:hover{
+    background: white;
+    color: black;
+}
+.buttons button:active{
+    transform: scale(.95);
+}
+.reset-btn{
+    position: absolute;
+    bottom: 18px;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.reset-btn:hover{
+    background: red;
+}

@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link href="https://fonts.cdnfonts.com/css/ds-digital" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <div class="team">
+                <h3>TEAM1</h3>
+                <div class="score" id="t1score">0</div>
+                <div class="buttons">
+                    <button onclick="addTeam1(1)">+1</button>
+                     <button onclick="addTeam1(2)">+2</button>
+                      <button onclick="addTeam1(3)">+3</button>
+                </div>
+            </div>
+            <div class="team">
+                <h3>TEAM2
+                </h3>
+                    <div class="score" id="t2score">0</div>
+                <div class="buttons">
+                    <button onclick="addTeam2(1)">+1</button>
+                     <button onclick="addTeam2(2)">+2</button>
+                      <button onclick="addTeam2(3)">+3</button>
+                </div>
+            </div>
+            <button class="reset-btn" onclick="reset()">RESET</button>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
